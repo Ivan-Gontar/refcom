@@ -1,0 +1,253 @@
+@import ./normalize.css
+@import ./variables.css
+@import ./fonts.css
+
+.container
+  width: 100%
+  max-width: var(--container-width)
+  margin: 0 auto
+
+.menu-item
+  font-family: var(--font-family)
+  font-style: normal
+  font-weight: 400
+  font-size: clamp(16px, 1vw, 20px)
+  line-height: 100%
+  white-space: wrap
+  color: var(--white)
+
+[class*="__img"]
+  border-radius: 7px
+
+// Header common styles start
+
+.header__item,
+.header__item-link,
+.header__sub-items
+  display: flex
+
+.header__item,
+.header__sub-items,
+.button
+  border-radius: 7px
+
+.header__item,
+.header__sub-items
+  flex-flow: column nowrap
+
+.header__item,
+.footer__item,
+.header__sub-item,
+.sub-title-link
+  white-space: wrap
+  cursor: pointer
+  &:hover
+    transform: scale(1.005)
+
+.header__item-link
+  gap: 0.75rem
+  &::after
+    content: url("/src/assets/img/svg/menu-arrow.svg")
+    transition: all 0.5s ease-in-out
+  &.rotate::after
+    transform: rotate(180deg)
+
+// Header common styles end
+
+// Title common styles start
+
+.title
+  font-family: var(--font-family)
+
+// Title common styles end
+
+// Animation common styles start
+
+[class*="enter-active"],
+[class*="leave-active"]
+  transition: all 0.3s cubic-bezier(1, 0.5, 0.8, 1)
+
+[class*="enter-from"],
+[class*="leave-to"]
+  // transform: translateY(-35px)
+  opacity: 0
+
+// Animation common styles end
+
+// Circle animation common styles start
+
+[class*="why__animated-circle-title-"]
+  font-weight: 400
+  font-size: clamp(1rem, 0.8rem + 1vw, 2rem)
+  line-height: 120%
+  color: var(--light-green)
+
+// Circle animation common styles end
+
+// Footer common styles start
+
+.footer__title,
+.footer__item-link,
+.footer__copyright-link
+  font-weight: 400
+  line-height: 100%
+  color: var(--white)
+
+.footer__item-link,
+.footer__copyright-link
+  font-family: var(--font-family)
+
+// Footer common styles end
+
+//Statement common styles start
+
+.statement,
+.statement__container,
+.statement__contact-block-wrapper,
+.statement__address-wrapper,
+.statement__contacts-wrapper,
+.statement__info-block,
+.statement__info-about,
+.statement__info-announce-title,
+.statement__info-announce-description,
+.statement__info-announce-wrapper,
+.statement__info-announce-section-wrapper,
+.statement__competences-block,
+.statement__competences-wrapper,
+.statement__competences-title-wrapper,
+.statement__capability,
+.statement__capability-img,
+.statement__container-element,
+.statement__competences-cards,
+.statement__competences-card-wrapper,
+.statement__competences-card-img,
+.statement__competences-card
+  position: relative
+
+.statement,
+.statement__competences-block,
+.statement__info-about,
+.statement__competences-title-wrapper,
+.statement__competences-cards
+  height: 100%
+
+.statement,
+.statement__competences-block,
+.statement__info-about,
+.statement__info-announce-title,
+.statement__info-announce-description,
+.statement__capability,
+.statement__capability-img,
+.statement__competences-wrapper,
+.statement__competences-title-wrapper,
+.statement__competences-cards
+  width: 100%
+
+.statement__contact-block-wrapper,
+.statement__info-block,
+.statement__info-about,
+.statement__about-title-wrapper,
+.statement__info-announce-wrapper,
+.statement__info-announce-section-wrapper,
+.statement__competences-title-wrapper,
+.statement__competences-cards,
+.statement__competences-card-wrapper,
+.statement__competences-card
+  display: flex
+
+.statement__address-title,
+.statement__contacts-title
+  font-weight: 700
+
+.statement__about-title,
+.statement__capability-title,
+.statement__info-announce-title,
+.statement__competences-title
+  font-weight: 600
+
+.statement__address-subtitle,
+.statement__contacts-phone,
+.statement__contacts-email,
+.statement__contacts-web,
+.statement__competences-card-title,
+.statement__competences-card-description,
+.statement__info-announce-description
+  font-weight: 400
+
+.statement__about-title,
+.statement__capability-title,
+.statement__competences-title,
+.statement__competences-card-title
+  line-height: 100%
+
+.statement__address-title,
+.statement__address-subtitle,
+.statement__contacts-title,
+.statement__contacts-phone,
+.statement__contacts-email,
+.statement__contacts-web,
+.statement__info-announce-title,
+.statement__info-announce-description,
+.statement__competences-card-description
+  line-height: 120%
+
+.statement__info-block,
+.statement__info-about,
+.statement__competences-card
+  flex-flow: row nowrap
+
+.statement__about-title-wrapper,
+.statement__info-announce-wrapper,
+.statement__info-announce-section-wrapper,
+.statement__competences-cards,
+.statement__competences-card-wrapper
+  flex-flow: column nowrap
+
+.statement__address-wrapper,
+.statement__contacts-wrapper
+  display: block
+  width: 40vw
+
+.statement__address-title,
+.statement__address-subtitle,
+.statement__contacts-title,
+.statement__contacts-phone,
+.statement__contacts-email,
+.statement__contacts-web
+  font-size: clamp(0.875rem, 0.75rem + 0.63vw, 1.5rem)
+  color: var(--black)
+  padding-bottom: 1rem
+
+.statement__contacts-title,
+.statement__contacts-phone,
+.statement__contacts-email,
+.statement__contacts-web
+  text-align: right
+  white-space: nowrap
+  overflow-wrap: break-word
+
+.statement__contacts-phone::after,
+.statement__contacts-email::after,
+.statement__contacts-web::after
+  content: ""
+  display: inline-block
+  width: clamp(1.125rem, 1.5vw, 1.75rem)
+  height: clamp(1.125rem, 1.5vw, 1.75rem)
+  background-repeat: no-repeat
+  background-size: 100% 100%
+  vertical-align: text-top
+  margin-left: 0.5rem
+
+.statement__info-announce-wrapper,
+.statement__info-announce-section-wrapper
+  word-wrap: break-word
+
+.statement__info-announce-title,
+.statement__info-announce-description
+  font-size: clamp(0.875rem, 0.75rem + 0.63vw, 1.5rem)
+  color: var(--black)
+
+.statement__container-element
+  padding: 2vmax
+
+//Statement common styles end

@@ -1,0 +1,15 @@
+RewriteEngine On
+RewriteBase /
+RewriteRule ^statement/equipment/?$ ?page=statement/equipment [L,QSA]
+RewriteRule ^statement/service/?$ ?page=statement/service [L,QSA]
+RewriteRule ^statement/contact/?$ ?page=statement/contact [L,QSA]
+RewriteRule ^statement/about/?$ ?page=statement/about [L,QSA]
+RewriteRule ^statement/support/?$ ?page=statement/support [L,QSA]
+RewriteRule ^statement/competence/?$ ?page=statement/competence [L,QSA]
+RewriteRule ^media/?$ ?page=media [L,QSA]
+RewriteRule ^media/anapa/?$ ?page=media/anapa [L,QSA]
+RewriteRule ^media/stavropol/?$ ?page=media/stavropol [L,QSA]
+RewriteRule ^media/citrus/?$ ?page=media/citrus [L,QSA]
+RewriteRule ^media/chiller/?$ ?page=media/chiller [L,QSA]
+RewriteRule ^claim/?$ ?page=claim [L,QSA]
+ErrorDocument 404 https://refcom.space/404.php

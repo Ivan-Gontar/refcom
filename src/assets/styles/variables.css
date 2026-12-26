@@ -1,0 +1,27 @@
+:root {
+  --font-family: "Inter", sans-serif;
+  --second-family: "Inter", sans-serif;
+  --third-family: "SF Pro Text", sans-serif;
+
+  --dark-green: #004437;
+  --light-green: #b5d9a7;
+  --gray: #afbcb8;
+  --white: #fff;
+  --black: #000;
+  --light-green: #b5d9a7;
+  --dark-bg: #282828;
+  --label-red-arrow: #C5524C;
+  --dark-bg-opacity: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));
+  --header-item-active: rgba(0, 0, 0, 0.15);
+  --header-sub-menu-bg: rgba(0, 0, 0, 0.15);
+  --button-color: linear-gradient(360deg, #00ad8c 0%, #00755f 51.11%);
+  --solution-bg: rgba(255, 255, 255, 0.14);
+  --marquee-bg: linear-gradient(
+    90deg,
+    rgba(199, 199, 199, 0.18) 0%,
+    rgba(97, 97, 97, 0.18) 100%
+  );
+  --marquee-border: #b5d9a7;
+
+  --container-width: 1800px;
+}
